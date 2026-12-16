@@ -1,0 +1,21 @@
+# LLM & Embeddings (Google Gemini SDK)
+google-genai>=1.0.0
+
+# Vector Database (local persistent storage with metadata pre-filtering)
+chromadb>=0.5.0
+
+# Sparse Keyword Search (BM25)
+rank-bm25>=0.2.2
+
+# Lightweight Cross-Encoder Re-ranker (ONNX-based, fast on CPU, no PyTorch needed)
+flashrank>=0.2.8
+
+# Optional API Layer & Validation (if exposing as a FastAPI endpoint)
+fastapi>=0.115.0
+uvicorn>=0.32.0
+pydantic>=2.9.0
+python-dotenv>=1.0.1
+
+pymupdf
+
+langchain-text-splitters
