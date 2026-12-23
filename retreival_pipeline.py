@@ -168,4 +168,4 @@ Question: {question}"""
     }
 
 
-print(ask("tenant_a","give me the abstract of the paper published by Yuantu Luo"))
+# print(ask("tenant_a","give me the abstract of the paper published by Yuantu Luo"))

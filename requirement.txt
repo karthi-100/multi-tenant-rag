@@ -19,3 +19,7 @@ python-dotenv>=1.0.1
 pymupdf
 
 langchain-text-splitters
+ragas
+
+instructor[google-genai]
+jsonref
